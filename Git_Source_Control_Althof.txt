@@ -2,5 +2,4 @@ Belajar Git Source Control
 
 Nama Lengkap Kamu : Muhammad Fakhruddin Althof
 
-Saya senang belajar Git Source Control di Gamelab IndonesiaBaris uji reset
-Baris untuk di-revert
+Saya senang belajar Git Source Control di Gamelab Indonesia
